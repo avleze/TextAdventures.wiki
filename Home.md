@@ -15,3 +15,8 @@ We have the following classes:
 ## Game ##
 
 The Game class has the responsability to manage the games..
+
+|        Game       |
+|:-----------------:|
+| +prueba() +test() |
+***
