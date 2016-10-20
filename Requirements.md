@@ -5,5 +5,3 @@ Here we've to write the requirements of the system.
 * The **Player** can only have a certain amounts of objects from his inventory. 
 
 * The inventory isn't infinite.
-
-*
