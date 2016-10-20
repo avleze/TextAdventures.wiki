@@ -24,7 +24,8 @@ The Game class has the responsability to manage the games..
 
 <TABLE>
    <TR>
-      <TD>Data 1</TD>
+      <TD>Data 1 
+hola</TD>
       <TD>Data 2</TD>
    </TR>
    <TR>
