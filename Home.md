@@ -1,3 +1,5 @@
-# Index
+# About
 
 ***
+
+TextAdventures is about a ...
