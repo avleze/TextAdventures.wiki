@@ -8,3 +8,9 @@ Tenemos las siguientes clases:
 * Mapa.(conjunto de habitaciones)
 * Ítem.
 * Personaje.
+
+***
+
+## Partida ##
+
+La clase partida tendrá la responsabilidad de gestionar las partidas 
