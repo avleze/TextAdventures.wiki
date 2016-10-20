@@ -2,7 +2,7 @@
 
 Tenemos las siguientes clases:
 * Partida. (GestorPantalla, Mapa, Personaje interface personajePrincipal)
-* ¿Jugador.?
+* Jugador.
 * GestorPantalla.
 * Habitación.(mensajes, opciones, monstruos, ítems...)
 * Mapa.(conjunto de habitaciones)
