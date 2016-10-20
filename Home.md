@@ -20,4 +20,5 @@ The Game class has the responsability to manage the games..
 |:-----------------:|
 | +prueba()         |
 | +test()           |
+| +testPaco()       |
 ***
