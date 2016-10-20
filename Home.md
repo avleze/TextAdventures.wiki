@@ -24,16 +24,13 @@ The Game class has the responsability to manage the games..
 
 <TABLE>
    <TR>
-      <TD>Data 1 <br>hola</TD>
-      <TD>Data 2</TD>
+      <TD>Game</TD>
    </TR>
    <TR>
-      <TD>Data 3</TD>
-      <TD>Data 4</TD>
+      <TD> +Atributo1: Int<br>-Atributo2: String</TD>
    </TR>
    <TR>
-      <TD>Data 5</TD>
-      <TD>Data 6</TD>
+      <TD> +test1()<br>-test2()</TD>
    </TR>
 </TABLE>
 ***
