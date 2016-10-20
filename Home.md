@@ -1,16 +1,16 @@
-# Aventuras textoríficas #
+# TextAdventures #
 
 Tenemos las siguientes clases:
-* Partida. (GestorPantalla, Mapa, Personaje interface personajePrincipal)
-* Jugador.
-* GestorPantalla.
-* Habitación.(mensajes, opciones, monstruos, ítems...)
-* Mapa.(conjunto de habitaciones)
-* Ítem.
-* Personaje.
+* Game. (ScreenManager, Map, Character interface mainCharacter)
+* Player.
+* ScreenManager.
+* Room.(messages, options, monsters, items...)
+* Map.(set of rooms)
+* Item.
+* Character.
 
 ***
 
-## Partida ##
+## Game ##
 
-La clase partida tendrá la responsabilidad de gestionar las partidas 
+The Game class has the responsability to manage the games..
