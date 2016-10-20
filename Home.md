@@ -1,6 +1,7 @@
 # TextAdventures #
 
-Tenemos las siguientes clases:
+We have the following classes:
+
 * Game. (ScreenManager, Map, Character interface mainCharacter)
 * Player.
 * ScreenManager.
