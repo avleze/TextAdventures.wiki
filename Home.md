@@ -21,4 +21,19 @@ The Game class has the responsability to manage the games..
 | +prueba()         |
 | +test()           |
 | +testPaco()       |
+
+<TABLE>
+   <TR>
+      <TD>Data 1</TD>
+      <TD>Data 2</TD>
+   </TR>
+   <TR>
+      <TD>Data 3</TD>
+      <TD>Data 4</TD>
+   </TR>
+   <TR>
+      <TD>Data 5</TD>
+      <TD>Data 6</TD>
+   </TR>
+</TABLE>
 ***
