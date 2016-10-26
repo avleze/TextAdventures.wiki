@@ -43,18 +43,18 @@ Interface. It is *implemented* by **Monster**
 
 ##Monster##
 
-Contains the information about the monster type of enemy: Monster
+Contains the information about the type of enemy: Monster
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/monster.png)
 
 ##Option##
 
-Has the responsability of save the type of option
+Has the responsability of save the type of option.
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/option.png)
 
 ##Map##
-Bidimensional array of **Rooms**, is the map where 
+Bidimensional array of **Rooms**. The **Player** is going to travel it.
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/map.png)
 
