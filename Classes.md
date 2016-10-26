@@ -20,13 +20,13 @@ Interface. It is *implemented* by **Enemy** and **Player**
 
 Contains the information about the Player
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/player.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/player.PNG)
 
 ##Enemy##
 
 Interface. It is *implemented* by **Monster**
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/enemy.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/enemy.PNG)
 
 ##Monster##
 
@@ -53,7 +53,7 @@ Contains information about each cell of the **Map**. The **Message**, **Option**
 ##Inventory##
 Collection of **Item**
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/inventory.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Inventory.PNG)
 
 ##Item##
 Contains the type and use of the item.
