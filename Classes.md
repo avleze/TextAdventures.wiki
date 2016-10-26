@@ -1,4 +1,4 @@
-Here is a quick overview of the Class distribution.
+Here is a quick overview of the Class distribution. Each class will be expanded later
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/schema.png)
 
