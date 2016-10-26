@@ -1,17 +1,6 @@
-We have the following classes:
+Here is a quick overview of the Class distribution.
 
-* Game. (ScreenManager, Map, Character interface mainCharacter)
-* Character
-* Player.
-* Enemy.
-* Monster.
-* Option.
-* ScreenManager.
-* Room.(messages, options, monsters, items...)
-* Map.(set of rooms)
-* Inventory
-* Item.
-* Character.
+![](https://github.com/avleze/TextAdventures/blob/master/pics/schema.png)
 
 ***
 
