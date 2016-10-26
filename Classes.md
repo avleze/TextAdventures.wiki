@@ -1,5 +1,3 @@
-# TextAdventures #
-
 We have the following classes:
 
 * Game. (ScreenManager, Map, Character interface mainCharacter)
