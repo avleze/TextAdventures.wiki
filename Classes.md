@@ -12,7 +12,7 @@ The Game class has the responsability to move the player around the **Map**, cap
 
 ##Character##
 
-Interface. It is *implemented* by **Enemy** and **Player** 
+Abstract class. It is *implemented* by **Enemy** and **Player** 
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/character.png)
 
