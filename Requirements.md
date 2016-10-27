@@ -32,6 +32,8 @@ Here we have to write the requirements of the system.
 
 # Battle #
 
+The battle system consist on a Player vs Enemy combat. The player has a certain amount of items to be used in the battle like swords (with different elements), potions and talismans. Instead , the enemy has only swords to battle. The Player has several options in the battle (attack, use a potion, escape and dialog) while the enemy has only one (attack). The battle ends when one of two contrincants die, that is, when the healthpoints has reached zero value.
+
 # Options #
 
 When the **Avatar** enters in a room, the message and the moving options are displayed. One of the five moving options is to Battle with the Enemy.
@@ -50,5 +52,7 @@ We have two types of options:
  * MovingOptions -> related with the Avatar trvelling around the **Map**
  * BattleOptions -> When the player choose 
 
+# Win/Lose #
 
+The game ends when the player die or reach a determinated room (Treasure's room).
 
