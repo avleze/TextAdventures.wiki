@@ -10,3 +10,4 @@ TODO:
 * Think about a new class InventoryManager.
 * Change the type of the classes to an *enum*.
 * Make use cases.
+* Restrictions of non-null values.
