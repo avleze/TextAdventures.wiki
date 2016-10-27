@@ -12,7 +12,7 @@ The Game class has the responsability to move the player around the **Map**, cap
 
 ##Character##
 
-Abstract class. It is *implemented* by **Enemy** and **Player** 
+Abstract class. It is *inherited* by **Enemy** and **Player** 
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/character.png)
 
@@ -24,7 +24,7 @@ Contains the information about the Player
 
 ##Enemy##
 
-Interface. It is *implemented* by **Monster**
+Abstract class. It is *inherited* by **Monster**
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/enemy.PNG)
 
