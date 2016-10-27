@@ -34,5 +34,21 @@ Here we have to write the requirements of the system.
 
 # Options #
 
+When the **Avatar** enters in a room, the message and the moving options are displayed. One of the five moving options is to Battle with the Enemy.
+
+ * If the Player choose battle, four new battle options will be displayed on the screen:
+    
+     * Attack: Attack the Enemy
+     * Use Potion
+     * Dialog: If this option is selected a message from our Enemy will be displayed.   
+     * Scape: If this option is selected you could scape fro the battle or not. Depending on the Enemy that you are facing.
+
+Once the battle have finished the 
+
+We have two types of options:
+
+ * MovingOptions -> related with the Avatar trvelling around the **Map**
+ * BattleOptions -> When the player choose 
+
 
 
