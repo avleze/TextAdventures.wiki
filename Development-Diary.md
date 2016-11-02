@@ -17,4 +17,4 @@ We have some kind of sketch of a class diagram with the clasess of the game, fun
 We will port that sketch to formal UML and on that process we will partially correct the desing of the classes. And also we will add a few more requirements as soon as we delimit some game design aspects.
 
 
-To conclude, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most thigs written here.** See you on the next update!
+To conclude, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most things written here.** See you on the next update!
