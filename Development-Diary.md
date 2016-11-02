@@ -1,13 +1,18 @@
-Date 27th October, 2016
-________________________
+#Dev Diary - 27th October, 2016
 
-TODO:
+***
 
-* Change interfaces to abstract classes.
-* Explain things about Battles, how the player can win the game...
-* Explain the class Option.
-* Follow Java nomenclature 
-* Think about a new class InventoryManager.
-* Change the type of the classes to an *enum*.
-* Make use cases.
-* Restrictions of non-null values.
+First of all, let us introduce ourselves. As you could read on the home page of the wiki we are an small group of Students from UCA (Universidad de Cádiz) who are doing this modest game as a project for a subject called DSS(Software System's Design).
+
+###What we want to do?
+
+Well... That's a good question, our main idea is to do a text adventure strongly inspired by Zork and other text adventures. The main idea is that you, as the player, have to travel a maze and fight a monster in each room util you find the exit of it. 
+
+###What we have done until now?
+
+We have some kind of sketch of a class diagram with the clasess of the game, functionality, methods and class variables of each one.
+
+###What we will do to the next update?
+
+We will port that sketch to formal UML
+
