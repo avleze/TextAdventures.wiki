@@ -18,4 +18,3 @@ We will port that sketch to formal UML and on that process we will partially cor
 
 
 To conclude, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most thigs written here.** See you on the next update!
-
