@@ -43,7 +43,7 @@ When the **Avatar** enters in a room, the message and the moving options are dis
      * Attack: Attack the Enemy
      * Use Potion
      * Dialog: If this option is selected a message from our Enemy will be displayed.   
-     * Scape: If this option is selected you could scape fro the battle or not. Depending on the Enemy that you are facing.
+     * Scape: If this option is selected you could scape from the battle or not. Depending on the Enemy that you are facing.
 
 Once the battle have finished the moving options will be displayed on the screen and the player could move to the next room.
 
