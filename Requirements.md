@@ -45,12 +45,7 @@ When the **Avatar** enters in a room, the message and the moving options are dis
      * Dialog: If this option is selected a message from our Enemy will be displayed.   
      * Scape: If this option is selected you could scape fro the battle or not. Depending on the Enemy that you are facing.
 
-Once the battle have finished the 
-
-We have two types of options:
-
- * MovingOptions -> related with the Avatar trvelling around the **Map**
- * BattleOptions -> When the player choose 
+Once the battle have finished the moving options will be displayed on the screen and the player could move to the next room.
 
 # Win/Lose #
 
