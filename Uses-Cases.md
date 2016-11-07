@@ -15,7 +15,7 @@ In this section we will describe all the uses cases of our project.
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/Exit_Game_Case.png)
 
 ## Use Case: Select Action Move
-![](https://github.com/avleze/TextAdventures/blob/master/pics/Select_Action_Move.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Select_Action_Move_Case.png)
 
 ## Use Case: Select Action Fight
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/Select_Action_Fight.png)
