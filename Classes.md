@@ -6,7 +6,7 @@ Here is a quick overview of the Class distribution. Each class will be expanded 
 
 ## DecisionEngine ##
 
-The DecisionEngine class has the responsability to move the player around the **Map**, capture the **Option** introduced by the user (**InputManager**) and update the state of the **PlayerCharacter**.
+The DecisionEngine class has the responsability to move the player around the **Map**, capture the **Action** introduced by the user (**InputManager**) and update the state of the **PlayerCharacter**.
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/DecisionEngine.png)
 
@@ -25,7 +25,20 @@ The ConsoleInput class has the responsability to read the user input from the co
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/ConsoleInput.png)
 
+## OutputManager ##
+The OutputManager class has the responsability to manage the input via the **InputHandler**s
 
+![](https://github.com/avleze/TextAdventures/blob/master/pics/OutputManager.png)
+
+## OutputHandler ##
+Abstract class. It has to be **inherited** by all the classes that will be managed by the **OutputManager**.
+
+![](https://github.com/avleze/TextAdventures/blob/master/pics/OutputHandler.png)
+
+## ConsoleOutput ##
+The ConsoleInput class has the responsability to print the whole information about the game in the console.
+
+![](https://github.com/avleze/TextAdventures/blob/master/pics/ConsoleOutput.png)
 ##Player##
 
 Abstract class. It is *inherited* by **PlayerCharacter** and **Enemy**.
