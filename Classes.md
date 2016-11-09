@@ -11,7 +11,7 @@ The DecisionEngine class has the responsability to move the player around the **
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/DecisionEngine.png)
 
 ## InputManager ##
-This InputManager class has the responsability to manage the input via the **InputHandler**s
+Thes InputManager class has the responsability to manage the input via the **InputHandler**s
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/InputManager.png)
 
