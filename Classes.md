@@ -6,7 +6,7 @@ Here is a quick overview of the Class distribution. Each class will be expanded 
 
 ## DecisionEngine ##
 
-The DecisionEngine class has the responsability to move the player around the **Map**, capture the **Option** introduced by the user (**InputReader**) and update the state of the **PlayerCharacter**.
+The DecisionEngine class has the responsability to move the player around the **Map**, capture the **Option** introduced by the user (**InputManager**) and update the state of the **PlayerCharacter**.
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/DecisionEngine.png)
 
