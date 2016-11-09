@@ -75,7 +75,7 @@ Bidimensional array of **Rooms**. The **Player** is going to travel it.
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/Map.png)
 
 ##Room##
-Contains information about each cell of the **Map**. The **Message**, **Option** and the **Enemy** who is going to face the **Player**. 
+Contains information about each cell of the **Map**. The **Message**, **Action** and the **Enemy** who is going to face the **Player**. 
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/Room.png)
 
