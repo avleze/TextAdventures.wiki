@@ -10,8 +10,9 @@ The DecisionEngine class has the responsability to move the player around the **
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/game.png)
 
-## InputReader ##
-En proseso
+## InputManager ##
+This InputManager class has the responsability to manage the input via the **InputHandler**s
+
 
 ##Player##
 
