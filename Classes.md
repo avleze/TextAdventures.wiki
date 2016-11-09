@@ -20,6 +20,12 @@ Abstract class. It has to be inherited by all the classes that will be managed b
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/InputHandler.png)
 
+## ConsoleInput ##
+The ConsoleInput class has the responsability to read the user input from the console.
+
+![](https://github.com/avleze/TextAdventures/blob/master/pics/ConsoleInput.png)
+
+
 ##Player##
 
 Abstract class. It is *inherited* by **PlayerCharacter** and **Enemy**.
