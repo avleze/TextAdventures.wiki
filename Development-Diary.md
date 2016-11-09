@@ -18,3 +18,24 @@ We will port that sketch to formal UML and on that process we will partially cor
 
 
 To conclude, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most things written here.** See you on the next update!
+
+#Dev Diary - 9th November, 2016
+
+***
+
+Hello world! It's been a week since the last (and the first) update. Well,in design terms this week has been decisive, because we realised of how important the main loop of the game is. To shed some light on the topic, the structure of the main loop is the following:
+
+1. Seek for player position on the map
+2. Obtain room information
+3. Show options
+4. Read player input
+5. Process action
+6. Go to **1**
+
+##What have we done?
+
+In addition to the aforementioned, we have thought about design principles, and we realised that our design do not accomplish **SRP** (Single Responsability Principle) principle. *What does it means?* Well... The "Game" class have more than an unique responsability so we have refactored the class structucture and we have changed a few names, added some classes and changed responsabilities and methods. Take a look of it **here**.
+
+To conclude, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most things written here.** See you on the next update!
+
+
