@@ -12,59 +12,60 @@ The DecisionEngine class has the responsability to move the player around the **
 
 ## InputManager ##
 This InputManager class has the responsability to manage the input via the **InputHandler**s
+![](https://github.com/avleze/TextAdventures/blob/master/pics/InputManager.png)
 
 
 ##Player##
 
 Abstract class. It is *inherited* by **PlayerCharacter** and **Enemy**.
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/player.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Player.png)
 
 ##PlayerCharacter##
 
 Contains the information about the Player's Character.
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/playercharacter.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/PlayerCharacter.png)
 
 ##Enemy##
 
 Abstract class. It is *inherited* by **Monster**
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/enemy.PNG)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Enemy.png)
 
 ##Monster##
 
 Contains the information about the type of enemy: Monster
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/monster.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Monster.png)
 
-##Option##
+##Action##
 
 Has the responsability of save the type of option.
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/option.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Action.png)
 
 ##Map##
 Bidimensional array of **Rooms**. The **Player** is going to travel it.
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/map.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Map.png)
 
 ##Room##
 Contains information about each cell of the **Map**. The **Message**, **Option** and the **Enemy** who is going to face the **Player**. 
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/room.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Room.png)
 
 ##Inventory##
 Collection of **Item**
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/Inventory.PNG)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Inventory.png)
 
 ##Item##
 Contains the type and use of the item.
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/item.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Item.png)
 
 ##Message##
 Contains the tittle and the text that has to be showed on a **Room**
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/message.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Message.png)
