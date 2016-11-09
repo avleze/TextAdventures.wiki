@@ -17,13 +17,13 @@ En proseso
 
 Abstract class. It is *inherited* by **PlayerCharacter** and **Enemy**.
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/character.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/player.png)
 
 ##PlayerCharacter##
 
 Contains the information about the Player's Character.
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/player.PNG)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/playercharacter.PNG)
 
 ##Enemy##
 
