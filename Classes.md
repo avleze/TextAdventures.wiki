@@ -11,10 +11,14 @@ The DecisionEngine class has the responsability to move the player around the **
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/DecisionEngine.png)
 
 ## InputManager ##
-Thes InputManager class has the responsability to manage the input via the **InputHandler**s
+The InputManager class has the responsability to manage the input via the **InputHandler**s
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/InputManager.png)
 
+## InputHandler ##
+Abstract class. It has to be inherited by all the classes that will be managed by the InputManager.
+
+![](https://github.com/avleze/TextAdventures/blob/master/pics/InputHandler.png)
 
 ##Player##
 
@@ -42,7 +46,7 @@ Contains the information about the type of enemy: Monster
 
 ##Action##
 
-Has the responsability of save the type of option.
+Has the responsability of save the type of action.
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/Action.png)
 
