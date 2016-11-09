@@ -23,7 +23,7 @@ Abstract class. It is *inherited* by **PlayerCharacter** and **Enemy**.
 
 Contains the information about the Player's Character.
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/playercharacter.PNG)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/playercharacter.png)
 
 ##Enemy##
 
