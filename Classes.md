@@ -4,21 +4,24 @@ Here is a quick overview of the Class distribution. Each class will be expanded 
 
 ***
 
-## Game ##
+## DecisionEngine ##
 
-The Game class has the responsability to move the player around the **Map**, capture the **Option** introduced by the user and update the state of the **Player**
+The DecisionEngine class has the responsability to move the player around the **Map**, capture the **Option** introduced by the user (**InputReader**) and update the state of the **PlayerCharacter**.
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/game.png)
 
-##Character##
-
-Abstract class. It is *inherited* by **Enemy** and **Player** 
-
-![](https://github.com/avleze/TextAdventures/blob/master/pics/character.png)
+## InputReader ##
+En proseso
 
 ##Player##
 
-Contains the information about the Player
+Abstract class. It is *inherited* by **PlayerCharacter** and **Enemy**.
+
+![](https://github.com/avleze/TextAdventures/blob/master/pics/character.png)
+
+##PlayerCharacter##
+
+Contains the information about the Player's Character.
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/player.PNG)
 
