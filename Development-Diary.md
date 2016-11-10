@@ -34,7 +34,11 @@ Hello world! It's been a week since the last (and the first) update. Well,in des
 
 ##What have we done?
 
-In addition to the aforementioned, we have thought about design principles, and we realised that our design do not accomplish **SRP** (Single Responsability Principle) principle. *What does it means?* Well... The "Game" class had more than an unique responsability so we have refactored the class structucture and we have changed a few names, added some classes and changed responsabilities and methods. Take a look of it **[here](https://github.com/avleze/TextAdventures/wiki/Classes)**.
+In addition to the aforementioned, we have thought about design principles, and we realised that our design do not accomplish **SRP** (Single Responsability Principle) principle. *What does it means?* Well... The "Game" class had more than an unique responsability so we have refactored the class structucture and we have changed a few names, added some classes and changed responsabilities and methods. Take a look of it **[here](https://github.com/avleze/TextAdventures/wiki/Classes)**. Changing that we realised of we accomplished the other principles, **ISP**(Interface Segregation Principle), **OCP**(Open-Closed Principle), **LSP**(Liskov Substitution Principle), **DIP**(Dependenci Inversion Principle).
+
+1. **ISP**:
+2. **OCP**:
+3. **LSP**: 
 
 Also, focusing on design we have added a new page to the wiki with Uses Cases and its description. You could take a look of it **[here](https://github.com/avleze/TextAdventures/wiki/Uses-Cases)**.
 
