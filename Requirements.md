@@ -51,3 +51,8 @@ Once the battle have finished the moving options will be displayed on the screen
 
 The game ends when the player die or reach a determinated room (Treasure's room).
 
+# Main menu #
+The player will find a main menu in which he/she can choose one of the following options:
+ * **Create new game**: Create a new game overwriting the previous one.
+ * **Continue game**: The system loads the game where the player left it the last time.
+ * **Exit game**: The system is closed.
