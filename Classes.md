@@ -1,6 +1,6 @@
 Here is a quick overview of the Class distribution. Each class will be expanded later. **A dashed-line class represents an abstract class**.
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/schema.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Schema.png)
 
 ***
 
