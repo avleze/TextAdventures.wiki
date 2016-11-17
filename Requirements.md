@@ -33,30 +33,30 @@ Here we have to write the requirements of the system.
 # Null restriction on atributes:
  * **Player class:**
     * name ≠ null.
-    * id can't be null.
-    * healthPoints can be null.
+    * id ≠ null.
+    * healthPoints ≠ null.
  * **PlayerCharacter class:**
-    * xPosition can't be null.
-    * yPosition can't be null.
+    * xPosition ≠ null.
+    * yPosition ≠ null.
  * **Action class:**
-    * type can't be null.
-    * description can be null.
+    * type ≠ null.
+    * description = null.
  * **Map class:**
-    * rooms can't be null.
-    * width can't be null.
-    * height can't be null.
+    * rooms ≠ null.
+    * width ≠ null.
+    * height ≠ null.
  * **Room class:**
-    * message can't be null.
-    * actions can't be null.
-    * enemy can't be null.
+    * message ≠ null.
+    * actions ≠ null.
+    * enemy ≠ null.
  * **Inventory class:**
-    * items can be null.
+    * items = null.
  * **Item class:**
-    * id can't be null.
-    * type can't be null.
+    * id ≠ null.
+    * type ≠ null.
  * **Message class:**
-    * caption can't be null.
-    * message can't be null.
+    * caption ≠ null.
+    * message ≠ null.
 
 
 # Main menu #
