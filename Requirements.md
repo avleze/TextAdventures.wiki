@@ -30,6 +30,19 @@ Here we have to write the requirements of the system.
 
 * The player can only have a weapon equipped at the same time
 
+* Null restriction on atributes:
+ * *Player class:*
+   * name can't be null.
+   * id can't be null.
+
+
+
+# Main menu #
+The player will find a main menu in which he/she can choose one of the following options:
+ * **Create new game**: Create a new game overwriting the previous one.
+ * **Continue game**: The system loads the game where the player left it the last time.
+ * **Exit game**: The system is closed.
+
 # Battle #
 
 The battle system consist on a Player vs Enemy combat. The player has a certain amount of items to be used in the battle like swords (with different elements), potions and talismans. Instead , the enemy has only swords to battle. The Player has several options in the battle (attack, use a potion, escape and dialog) while the enemy has only one (attack). The battle ends when one of two contrincants die, that is, when the healthpoints has reached zero value.
@@ -51,8 +64,3 @@ Once the battle have finished the moving options will be displayed on the screen
 
 The game ends when the player die or reach a determinated room (Treasure's room).
 
-# Main menu #
-The player will find a main menu in which he/she can choose one of the following options:
- * **Create new game**: Create a new game overwriting the previous one.
- * **Continue game**: The system loads the game where the player left it the last time.
- * **Exit game**: The system is closed.
