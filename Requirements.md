@@ -32,7 +32,7 @@ Here we have to write the requirements of the system.
 
 # Null restriction on atributes:
  * **Player class:**
-    * name can't be null.
+    * name ≠ null.
     * id can't be null.
     * healthPoints can be null.
  * **PlayerCharacter class:**
