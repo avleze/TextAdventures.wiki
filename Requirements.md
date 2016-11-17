@@ -31,7 +31,7 @@ Here we have to write the requirements of the system.
 * The player can only have a weapon equipped at the same time
 
 * Null restriction on atributes:
- * *Player class:*
+ * **Player class:**
    * name can't be null.
    * id can't be null.
 
