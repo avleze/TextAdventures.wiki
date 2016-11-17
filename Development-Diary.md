@@ -30,7 +30,8 @@ Hello world! It's been a week since the last (and the first) update. Well,in des
 3. Show options
 4. Read player input
 5. Process action
-6. Go to **1**
+6. If(PlayerDead)-> GAME OVER
+   else Go to **1**
 
 ##What have we done?
 
