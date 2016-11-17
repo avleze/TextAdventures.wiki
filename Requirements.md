@@ -39,7 +39,6 @@ Here we have to write the requirements of the system.
     * xPosition ≠ null.
     * yPosition ≠ null.
  * **Action class:**
-    * type ≠ null.
     * description = null.
  * **Map class:**
     * rooms ≠ null.
@@ -53,7 +52,6 @@ Here we have to write the requirements of the system.
     * items = null.
  * **Item class:**
     * id ≠ null.
-    * type ≠ null.
  * **Message class:**
     * caption ≠ null.
     * message ≠ null.
