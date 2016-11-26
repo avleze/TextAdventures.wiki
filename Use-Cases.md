@@ -1,9 +1,9 @@
 In this section we will describe all the uses cases of our project.
 
-# Uses Cases Diagram
+# Use Cases Diagram
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/Use_Case_Diagram.png)
 
-# Uses Cases Description
+# Use Cases Description
 
 ## Use Case: Create New Game
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/Create_New_Game.png)
