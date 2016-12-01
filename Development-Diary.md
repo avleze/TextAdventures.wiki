@@ -47,4 +47,32 @@ In addition to changing the design we thought about adding a main menu with seve
 
 To conclude, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most things written here.** See you on the next update!
 
+#Dev Diary - 1st December, 2016
+***
 
+Hey! Welcome to the third update! I'm almost getting used to do this posts. It's been a few weeks since the last update and a lot of things change in this time. Now we are focused on the construction of the system or in other words the **implementation**.
+
+##What have we done?
+
+Well, first of all and the most important thing is to check the classes diagram **[here](https://github.com/avleze/TextAdventures/wiki/UML)**. The classes diagram have changed a lot since the last update.
+
+At this moment, the packages **es.uca.output**, **es.uca.player**, **es.uca.item** are implemented. We will implement the rest of the package for the next update, anyway we will talk about that later.
+
+We add another type of item **ArmorItem** that will reflect the armor that the player could have. This armors items will be pickable on the rooms.
+
+We **update** the pictures and descriptions od every class in the wiki page. Go check it **[here](https://github.com/avleze/TextAdventures/wiki/Classes)**.
+
+Also, now, you could **load any map** that you want from an XML file! Imagine that you are boored of the default maps, now, you could create your own map an load it from an XML file.
+
+##What we will do for the next updates?
+
+Well, currently we are working in mocking the classes, to make **unitary tests**. And also in some **DB system** to store the game(Map).
+
+As aforementioned, we will implement the remaining packages for the next updates.
+
+As every week we are still developing the **GUI** for console output, this will not be available until almost the last update. :(
+
+Also, we are working on a **turn-based BattleSystem** with diferent types of behaviours for enemies.
+
+
+To conclude, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most things written here.** See you on the next update!
