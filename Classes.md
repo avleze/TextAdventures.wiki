@@ -10,6 +10,21 @@ The DecisionEngine class has the responsability to move the player around the **
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/DecisionEngine.png)
 
+## OutputManager ##
+The OutputManager class has the responsability to manage the input via the **InputHandler**s
+
+![](https://github.com/avleze/TextAdventures/blob/master/pics/OutputManager.png)
+
+## OutputHandler ##
+Abstract class. It has to be **inherited** by all the classes that will be managed by the **OutputManager**.
+
+![](https://github.com/avleze/TextAdventures/blob/master/pics/OutputHandler.png)
+
+## ConsoleOutput ##
+The ConsoleInput class has the responsability to print the whole information about the game in the console.
+
+![](https://github.com/avleze/TextAdventures/blob/master/pics/ConsoleOutput.png)
+
 ## InputManager ##
 The InputManager class has the responsability to manage the input via the **InputHandler**s
 
@@ -25,20 +40,6 @@ The ConsoleInput class has the responsability to read the user input from the co
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/ConsoleInput.png)
 
-## OutputManager ##
-The OutputManager class has the responsability to manage the input via the **InputHandler**s
-
-![](https://github.com/avleze/TextAdventures/blob/master/pics/OutputManager.png)
-
-## OutputHandler ##
-Abstract class. It has to be **inherited** by all the classes that will be managed by the **OutputManager**.
-
-![](https://github.com/avleze/TextAdventures/blob/master/pics/OutputHandler.png)
-
-## ConsoleOutput ##
-The ConsoleInput class has the responsability to print the whole information about the game in the console.
-
-![](https://github.com/avleze/TextAdventures/blob/master/pics/ConsoleOutput.png)
 ##Player##
 
 Abstract class. It is *inherited* by **PlayerCharacter** and **Enemy**.
@@ -63,11 +64,10 @@ Contains the information about the type of enemy: Monster
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/Monster.png)
 
-##Action##
+##Item##
+Contains the type and use of the item.
 
-Has the responsability of save the type of action.
-
-![](https://github.com/avleze/TextAdventures/blob/master/pics/Action.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Item.png)
 
 ##Map##
 Bidimensional array of **Rooms**. The **Player** is going to travel it.
@@ -79,15 +79,11 @@ Contains information about each cell of the **Map**. The **Message**, **Action**
 
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/Room.png)
 
-##Inventory##
-Collection of **Item**
+##Action##
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/Inventory.png)
+Has the responsability of save the type of action.
 
-##Item##
-Contains the type and use of the item.
-
-![](https://github.com/avleze/TextAdventures/blob/master/pics/Item.png)
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Action.png)
 
 ##Message##
 Contains the tittle and the text that has to be showed on a **Room**
