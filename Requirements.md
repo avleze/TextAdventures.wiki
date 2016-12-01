@@ -22,11 +22,11 @@ Here we have to write the requirements of the system.
 
 |   |Water|Fire|Wind|Earth|TEPIC|
 |------|------|------|------|------|------|
-|Water|Base|Increase|Decrease|Base|Decrease|
-|Fire|Decrease|Base|Increase|Base|Decrease|
-|Wind|Increase|Decrease|Base|Increase|Decrease|
-|Earth|Decrease|Increase|Decrease|Base|Decrease|
-|TEPIC|Increase|Increase|Increase|Increase|Base|
+|Water|Base(x1)|Increase(x2)|Decrease(x0.5)|Base(x1)|Decrease(x0.5)|
+|Fire|Decrease(x0.5)|Base(x1)|Increase(x2)|Base(x1)|Decrease(x0.5)|
+|Wind|Increase(x2)|Decrease(x0.5)|Base(x1)|Increase(x2)|Decrease(x0.5)|
+|Earth|Decrease(x0.5)|Increase(x2)|Decrease(x0.5)|Base(x1)|Decrease(x0.5)|
+|TEPIC|Increase(x2)|Increase(x2)|Increase(x2)|Increase(x2)|Base(x1)|
 
 * The player can only have a weapon equipped at the same time
 
