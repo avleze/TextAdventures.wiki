@@ -95,14 +95,14 @@ Yes, if you havent noticed before we add some design patterns to our design and 
 
 	- Why? Well, we added diferents behaviours for enemies and we wanted that each enemy was created with a random behavior. So we added three diferent "factory methods" (one per behaviour) and we call one them randomly when an *Enemy* is instanciated. This is the UML associated to this pattern in our diagram:
 
-	![Factory](http://)
+	![](https://github.com/avleze/TextAdventures/blob/master/pics/FactoryMethod.png)
 
 
 - Behavioural patterns: those who deal with the comunication of the objects. In this category we add some **Strategies**
 
 	- Why? As aforementioned we added diferent behaviours for enemies, **Strategy** let us select the enemy behaviour on running time. So that's why we added it. This is the UML associated to this pattern in our diagram:
 
-	![Factory](http://)
+	![](https://github.com/avleze/TextAdventures/blob/master/pics/Strategy.png)
 
 
 ####Other changes
