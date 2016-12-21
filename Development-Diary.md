@@ -76,3 +76,58 @@ Also, we are working on a **turn-based BattleSystem** with diferent types of beh
 
 
 To conclude, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most things written here.** See you on the next update!
+
+
+# Dev Diary - 18th December, 2016 - The Pattern Update
+***
+
+Ahoy! I'ts been almost three weeks, I'm almost getting used to do one update every three weeks! Like the other times a lot of things have changed during this time, but we will talk about that later. This is the first update with name because is the first "playable" version of the game. Currently is a console game, whitout any GUI or even buttons, all the actions are readed by the comand line. We are going to change that for the nexts updates. Having said that let's go to have some action!
+
+##What have we done? (Spoiler: design patterns)
+
+####Patterns
+
+Yes, if you havent noticed before we add some design patterns to our design and code. Usign this patterns we could have better organization in our code. **Wich patterns have we add?** Well... one of each category. Let me extend that, there are three categories of design patterns, all of them were proposed by Enrich Gamma one of the thinking heads behind this.
+
+- Structural Partterns: those who simplify the relations between classes. In this category we add one
+
+- Creational Patterns: those who deal with the creation of the objects. In this category we add one **factory method**
+
+	- Why? Well, we added diferents behaviours for enemies and we wanted that each enemy was created with a random behavior. So we added three diferent "factory methods" (one per behaviour) and we call one them randomly when an *Enemy* is instanciated. This is the UML associated to this pattern in our diagram:
+
+	![Factory](http://)
+
+
+- Behavioural patterns: those who deal with the comunication of the objects. In this category we add some **Strategies**
+
+	- Why? As aforementioned we added diferent behaviours for enemies, **Strategy** let us select the enemy behaviour on running time. So that's why we added it. This is the UML associated to this pattern in our diagram:
+
+	![Factory](http://)
+
+
+####Other changes
+
+- Fixed battle system, the enemies attacks will no longuer heal you.
+- Fixed enemy healing on battle
+- Added diferents behaviours for enemies:
+	- **Agressive**: Aways attack.
+	- **Healer**: Always heal himself. (Be careful with them!)
+	- **Random**: Attacks or heals himself randomly.
+- Added some colours to ConsoleOutput.
+- Added a boss room: It's the toughest enemy in the game, you have to beat him to win the game, so prepare yourself!
+- Fixed map loading from XML.
+- Fixed XML file: Enemies will now have a weapon.
+- Added "Run Away" option to battle menu: this option let you run away battle.
+- Life and name of the enemy is now visible on battle.
+- Life and name of the player is now visible on battle.
+- Armor now have duration. Once you broke it you will have to throw it away(Not implemented yet).
+- Added one test class that let's you try the game.
+
+
+##What we will do?
+
+I have talk about that in other updates, but with the next update we want to add an interface(Probably using **Swing**), related with that is the addition of buttons and event programming to deal with them. Also it's time to do some test so we will add unit tests to our program (Probably with **JUnit**). We have planned to move the data to some database (Probably **mySQL**)(and probably using **Hibernate**), because save the data in an XML is not the best way to do it ;). **Aspects** and **contracts** are also future projects.
+
+
+So that was our four update, as you can see is plenty of changes. To conclude, as always, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most things written here.** See you on the next update!
+
