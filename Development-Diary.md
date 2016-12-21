@@ -127,7 +127,7 @@ Yes, if you havent noticed before we add some design patterns to our design and 
 - Life and name of the player is now visible on battle.
 - Armor now have duration. Once you broke it you will have to throw it away(Not implemented yet).
 - Added one test class that let's you try the game.
-
+- Added different kinds of potions: SimplePotion(Tradicionl Potion or RecoveryItem), SuperPotion, HyperPotion
 
 ##What we will do?
 
