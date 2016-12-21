@@ -89,7 +89,12 @@ Ahoy! I'ts been almost three weeks, I'm almost getting used to do one update eve
 
 Yes, if you havent noticed before we add some design patterns to our design and code. Usign this patterns we could have better organization in our code. **Wich patterns have we add?** Well... one of each category. Let me extend that, there are three categories of design patterns, all of them were proposed by Enrich Gamma one of the thinking heads behind this.
 
-- Structural Partterns: those who simplify the relations between classes. In this category we add one
+- Structural Partterns: those who simplify the relations between classes. In this category we add one **Decorator**
+
+	- Why? We added differnt types of potions (recoveryItems), the Decorator will help us soon when we implement the posibility of combine them to generate better potions. This is the UML associated to this pattern in our diagram:
+
+
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Decorator.png)
 
 - Creational Patterns: those who deal with the creation of the objects. In this category we add one **factory method**
 
