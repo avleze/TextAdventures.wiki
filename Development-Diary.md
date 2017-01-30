@@ -149,7 +149,7 @@ We added a new Behavioural Pattern, as we said these patterns are those who deal
 
 The pattern we have added is one **Template Method**, that allow us to add a *ColorBlind mode* to do the game more accesible for those who are colorblinded 
 
-- Why? The screen presentations algorthim follows an specific order (first player info, next room info...) **Template Method** allows us to change the specific implementation of any of these algorithms without changing that execution order. 
+- Why? The screen presentations algorithm follows an specific order (first player info, next room info...) **Template Method** allows us to change the specific implementation of any of these algorithms without changing that execution order. 
 
 ![](https://i.imgsafe.org/f39d48bfd3.png)
 
