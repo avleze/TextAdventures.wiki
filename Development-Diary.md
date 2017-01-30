@@ -151,7 +151,7 @@ The pattern we have added is one **Template Method**, that allow us to add a *Co
 
 - Why? The screen presentations algorthim follows an specific order (first player info, next room info...) **Template Method** allows us to change the specific implementation of any of these algorithms without changing that execution order. 
 
-![](https://github.com/avleze/TextAdventures/blob/master/pics/Strategy.png)
+![](https://i.imgsafe.org/f39d48bfd3.png)
 
 
 ####Other Changes
