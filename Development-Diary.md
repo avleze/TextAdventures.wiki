@@ -141,7 +141,7 @@ So that was our four update, as you can see is plenty of changes. To conclude, a
 
 Hey! It's been around a month since the last update, hope you all have a good christmas! This is the last update we will do in a while so it is fully charged of changes. The game is still playable like in the last update. We have some good and bad news, but we will talk about that later. This update is called "The pattern update" for good reasons, like the last update we have also added one new pattern that bring one new functionality.
 
-###What chave we done?
+###What have we done?
 
 ####Pattern
 
