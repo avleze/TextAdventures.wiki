@@ -136,3 +136,36 @@ I have talk about that in other updates, but with the next update we want to add
 
 So that was our four update, as you can see is plenty of changes. To conclude, as always, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most things written here.** See you on the next update!
 
+# Dev Diary - 30th January , 2017 - The Pattern Update Returns
+***
+
+Hey! It's been around a month since the last update, hope you all have a good christmas! This is the last update we will do in a while so it is fully charged of changes. The game is still playable like in the last update. We have some good and bad news, but we will talk about that later. This update is called "The pattern update" for good reasons, like the last update we have also added one new pattern that bring one new functionality.
+
+###What chave we done?
+
+####Pattern
+
+We added a new Behavioural Pattern, as we said these patterns are those who deal with the communication of the objects.
+
+The pattern we have added is one **Template Method**, that allow us to add a *ColorBlind mode* to do the game more accesible for those who are colorblinded 
+
+- Why? The screen presentations algorthim follows an specific order (first player info, next room info...) **Template Method** allows us to change the specific implementation of any of these algorithms without changing that execution order. 
+
+![](https://github.com/avleze/TextAdventures/blob/master/pics/Strategy.png)
+
+
+####Other Changes
+
+
+- Fixed battle system, now the battles are a little bit more fair
+- Added one new xml example map
+- The combination system now works! :) You could combine one or more potions of your inventory to make HyperPotions or Superpotions. (This was implemented wih the Decorator on the last update)
+- Added ColorBlind mode.
+- Changed colours on console output
+- Fixed Boss room.
+
+####What we will do?
+
+On the last update we said that we want to move the game to Swing. And add an interface. We are thinking on moving the game to libGDX that is a free software multimedia java framework that could allow us to launch an android, web and desktop version of TextAdventures.
+
+So that was our five and last update on a while, as you can see is plenty of changes. To conclude, as always, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most things written here.** See you on the next update!
