@@ -4,22 +4,22 @@
 
 First of all, let us introduce ourselves. As you could read on the home page of the wiki we are an small group of Students from UCA (Universidad de Cádiz) who are doing this modest game as a project for a subject called DSS(Software System's Design).
 
-###What we want to do?
+### What we want to do?
 
 Well... That's a good question, our main idea is to do a text adventure strongly inspired by Zork and other text adventures. The main idea is that you, as the player, have to travel a maze and fight a monster in each room util you find the exit of it. 
 
-###What we have done until now?
+### What we have done until now?
 
 We have some kind of sketch of a class diagram with the clasess of the game, functionality, methods and class variables of each one.
 
-###What we will do to the next update?
+### What we will do to the next update?
 
 We will port that sketch to formal UML and on that process we will partially correct the desing of the classes. And also we will add a few more requirements as soon as we delimit some game design aspects.
 
 
 To conclude, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most things written here.** See you on the next update!
 
-#Dev Diary - 9th November, 2016
+# Dev Diary - 9th November, 2016
 
 ***
 
@@ -33,7 +33,7 @@ Hello world! It's been a week since the last (and the first) update. Well,in des
 6. If(PlayerDead)-> GAME OVER
    else Go to **1**
 
-##What have we done?
+## What have we done?
 
 In addition to the aforementioned, we have thought about design principles, and we realised that our design do not accomplish **SRP** (Single Responsability Principle) principle. *What does it means?* Well... The "Game" class had more than an unique responsability so we have refactored the class structucture and we have changed a few names, added some classes and changed responsabilities and methods. Take a look of it **[here](https://github.com/avleze/TextAdventures/wiki/Classes)**. Changing that we realised of we accomplished the other principles, **ISP**(Interface Segregation Principle), **OCP**(Open-Closed Principle), **LSP**(Liskov Substitution Principle), **DIP**(Dependenci Inversion Principle).
 
@@ -47,12 +47,12 @@ In addition to changing the design we thought about adding a main menu with seve
 
 To conclude, **remember that this is a development diary, don't take everything that is write here as a fact. We would change the most things written here.** See you on the next update!
 
-#Dev Diary - 1st December, 2016
+# Dev Diary - 1st December, 2016
 ***
 
 Hey! Welcome to the third update! I'm almost getting used to do this posts. It's been a few weeks since the last update and a lot of things change in this time. Now we are focused on the construction of the system or in other words the **implementation**.
 
-##What have we done?
+## What have we done?
 
 Well, first of all and the most important thing is to check the classes diagram **[here](https://github.com/avleze/TextAdventures/wiki/UML)**. The classes diagram have changed a lot since the last update.
 
@@ -64,7 +64,7 @@ We **update** the pictures and descriptions od every class in the wiki page. Go 
 
 Also, now, you could **load any map** that you want from an XML file! Imagine that you are boored of the default maps, now, you could create your own map an load it from an XML file.
 
-##What we will do for the next updates?
+## What we will do for the next updates?
 
 Well, currently we are working in mocking the classes, to make **unitary tests**. And also in some **DB system** to store the game(Map).
 
@@ -83,9 +83,9 @@ To conclude, **remember that this is a development diary, don't take everything 
 
 Ahoy! I'ts been almost three weeks, I'm almost getting used to do one update every three weeks! Like the other times a lot of things have changed during this time, but we will talk about that later. This is the first update with name because is the first "playable" version of the game. Currently is a console game, whitout any GUI or even buttons, all the actions are readed by the comand line. We are going to change that for the nexts updates. Having said that let's go to have some action!
 
-##What have we done? (Spoiler: design patterns)
+## What have we done? (Spoiler: design patterns)
 
-####Patterns
+#### Patterns
 
 Yes, if you havent noticed before we add some design patterns to our design and code. Usign this patterns we could have better organization in our code. **Wich patterns have we add?** Well... one of each category. Let me extend that, there are three categories of design patterns, all of them were proposed by Enrich Gamma one of the thinking heads behind this.
 
@@ -110,7 +110,7 @@ Yes, if you havent noticed before we add some design patterns to our design and 
 	![](https://github.com/avleze/TextAdventures/blob/master/pics/Strategy.png)
 
 
-####Other changes
+#### Other changes
 
 - Fixed battle system, the enemies attacks will no longuer heal you.
 - Fixed enemy healing on battle
@@ -129,7 +129,7 @@ Yes, if you havent noticed before we add some design patterns to our design and 
 - Added one test class that let's you try the game.
 - Added different kinds of potions: SimplePotion(Tradicionl Potion or RecoveryItem), SuperPotion, HyperPotion
 
-##What we will do?
+## What we will do?
 
 I have talk about that in other updates, but with the next update we want to add an interface(Probably using **Swing**), related with that is the addition of buttons and event programming to deal with them. Also it's time to do some test so we will add unit tests to our program (Probably with **JUnit**). We have planned to move the data to some database (Probably **mySQL**)(and probably using **Hibernate**), because save the data in an XML is not the best way to do it ;). **Aspects** and **contracts** are also future projects.
 
@@ -141,9 +141,9 @@ So that was our four update, as you can see is plenty of changes. To conclude, a
 
 Hey! It's been around a month since the last update, hope you all have a good christmas! This is the last update we will do in a while so it is fully charged of changes. The game is still playable like in the last update. We have some good and bad news, but we will talk about that later. This update is called "The pattern update" for good reasons, like the last update we have also added one new pattern that bring one new functionality.
 
-###What have we done?
+### What have we done?
 
-####Pattern
+#### Pattern
 
 We added a new Behavioural Pattern, as we said these patterns are those who deal with the communication of the objects.
 
@@ -154,7 +154,7 @@ The pattern we have added is one **Template Method**, that allow us to add a *Co
 ![](https://github.com/avleze/TextAdventures/blob/master/pics/TemplateMethod.png)
 
 
-####Other Changes
+#### Other Changes
 
 
 - Fixed battle system, now the battles are a little bit more fair
@@ -164,7 +164,7 @@ The pattern we have added is one **Template Method**, that allow us to add a *Co
 - Changed colours on console output
 - Fixed Boss room.
 
-####What we will do?
+#### What we will do?
 
 On the last update we said that we want to move the game to Swing. And add an interface. We are thinking on moving the game to libGDX that is a free software multimedia java framework that could allow us to launch an android, web and desktop version of TextAdventures.
 
